@@ -38,7 +38,7 @@
     "prettier": "^3.2.5",
     "tailwindcss": "^4.3.3",
     "typescript": "^5.3.3",
-    "vercel": "^59.16.0",
+    "vercel": "^68.5.0",
     "vitest": "^4.1.11"
   },
   "lint-staged": {
